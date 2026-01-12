@@ -46,6 +46,6 @@ document.addEventListener("keydown", (event) => {
 
 console.log("Testing");
 console.log("second");
-console.log("second");
+console.log("third");
 console.log("second");
 console.log("second");
