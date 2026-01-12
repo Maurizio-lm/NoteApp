@@ -1,0 +1,120 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    background: linear-gradient(rgb(230, 133, 217), rgb(8, 236, 236));
+    width: 100%;
+    min-height: 100vh;
+    color: white;
+    padding: 4% 10%;
+}
+
+/* ===== TITLE ===== */
+.container h1{
+    display: flex;
+    align-items: center;
+    font-size: 2.2rem;
+    font-weight: 600;
+    gap: 10px;
+}
+
+.container h1 img{
+    width: 60px;
+}
+
+/* ===== BUTTON ===== */
+.container .btn{
+    background: linear-gradient(rgb(197, 3, 171), rgb(236, 16, 126));
+    display: inline-flex;
+    align-items: center;
+    font-size: 1rem;
+    color: white;
+    border-radius: 40px;
+    border: none;
+    padding: 10px 22px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.container .btn img{
+    width: 22px;
+    margin-right: 8px;
+}
+
+/* ===== NOTES AREA ===== */
+.noteContainer{
+    margin-top: 20px;
+}
+
+/* ===== NOTE TEXT ===== */
+.text{
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    min-height: 150px;
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    outline: none;
+    padding: 20px;
+    margin: 20px 0;
+    word-wrap: break-word;
+}
+
+.text img{
+    width: 22px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* ===========================
+   📱 MOBILE (max-width: 600px)
+   =========================== */
+@media (max-width: 600px){
+    .container{
+        padding: 20px;
+    }
+
+    .container h1{
+        font-size: 1.6rem;
+    }
+
+    .container h1 img{
+        width: 40px;
+    }
+
+    .container .btn{
+        font-size: 0.9rem;
+        padding: 8px 18px;
+    }
+
+    .text{
+        max-width: 100%;
+        min-height: 130px;
+        padding: 15px;
+    }
+}
+
+/* ===========================
+   📱 TABLET (max-width: 900px)
+   =========================== */
+@media (max-width: 900px){
+    .container{
+        padding: 5%;
+    }
+
+    .container h1{
+        font-size: 1.9rem;
+    }
+
+    .text{
+        max-width: 100%;
+    }
+}
