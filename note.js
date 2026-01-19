@@ -43,9 +43,3 @@ document.addEventListener("keydown", (event) => {
         event.preventDefault();
     }
 })
-
-console.log("Testing");
-console.log("second");
-console.log("third");
-console.log("second");
-console.log("second");
